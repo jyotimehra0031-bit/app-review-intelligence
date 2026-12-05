@@ -1,0 +1,7 @@
+{
+  "n_labelled": 100,
+  "n_negative": 45,
+  "sentiment_accuracy": 0.75,
+  "sentiment_accuracy_stars_baseline": 0.81,
+  "theme_hit_rate": 0.8
+}
