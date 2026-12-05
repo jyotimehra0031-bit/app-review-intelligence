@@ -10,7 +10,7 @@ A pipeline that turns public Google Play reviews into a short report: what users
 2. **Analyses** every review: sentiment from a multilingual Hugging Face model, and complaint themes from keyword rules (a review can have several themes, including some Hinglish words).
 3. **Reports** per app: share of negative reviews, top complaint themes, and example reviews.
 
-About 3,000 reviews were analysed, [DATE RANGE].
+About 3,000 reviews were analysed, [3-5 Dec ,2026].
 
 ## How reliable is it?
 
